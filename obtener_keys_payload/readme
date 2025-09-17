@@ -1,0 +1,5 @@
+#Instalar 
+pip3 install openpyxl
+
+#Ejecutar
+python3 obtener_key_payload.py

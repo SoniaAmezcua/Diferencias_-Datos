@@ -1,0 +1,23 @@
+{
+  "routeCode": "R01",
+  "routeShortName": "Route-short",
+  "routeLongName": "Route long name",
+  "minimumSeats": 1,
+  "routeStatus": "ACTIVE",
+  "routeDescription": "Route via 01",
+  "updateTime": "2019-08-24T14:15:22Z",
+  "originPlaceCode": "PLACE02",
+  "destinationPlaceCode": "PLACE01",
+  "places": [
+    {
+      "order": 1,
+      "placeCode": "PLACE01"
+    }
+  ],
+  "vehicleTypeCode": [
+    "VT01"
+  ],
+  "depotCode": [
+    "DEP01"
+  ]
+}
